@@ -1,0 +1,75 @@
+<h1>Dodaj Swojego Chomika</h1>
+
+<%= form_with url: homiki_utworz_path, method: :post do |form| %>
+  <div class="field">
+    <label>Imię:</label>
+    <%= text_field_tag :imie, nil, required: true %>
+  </div>
+
+  <div class="field">
+    <label>Wiek (w miesiącach):</label>
+    <%= number_field_tag :wiek, nil, required: true %>
+  </div>
+
+  <div class="field">
+    <label>Kolor:</label>
+    <%= text_field_tag :kolor, nil, required: true %>
+  </div>
+
+  <div class="field">
+    <label>Opis:</label>
+    <%= text_area_tag :opis, nil, rows: 4 %>
+  </div>
+
+  <%= submit_tag "Dodaj Chomika", class: "submit-button" %>
+<% end %>
+
+<%= link_to "← Powrót", root_path, class: "button" %>
+
+<style>
+    body {
+        font-family: "Lucida Calligraphy";
+        background: #8700a8;
+        background: linear-gradient(90deg,rgba(135, 0, 168, 1) 0%, rgba(178, 60, 199, 1) 35%, rgba(187, 0, 255, 1) 100%);
+        padding: 20px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    h1 { color: #770699; text-align: center; }
+    .field {
+        margin-bottom: 15px;
+    }
+    .field label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+    .field input, .field textarea {
+        width: 100%;
+        padding: 10px;
+        border: 2px solid #e435ff;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+    .submit-button {
+        background: #ec78ff;
+        color: white;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .submit-button:hover { background: #ee93fd; }
+    .button {
+        display: inline-block;
+        background: #ccc;
+        color: #333;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+</style>

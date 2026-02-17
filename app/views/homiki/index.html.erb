@@ -1,0 +1,35 @@
+<h1>Fajne Chomiki (Serio fajne)</h1>
+
+<p>Chomiki to fajne zwierzątka, najciekawsze jednak jest jak kończą swój żywot ponieważ jest to jedna wielka niewiadoma</p><br><br>
+
+<img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=600" style="max-width: 400px; border-radius: 10px; margin: 20px; border: 3px solid #e435ff;"><br>
+<%= link_to "Ostatnie Zgony", homiki_lista_path, class: "button" %>
+<%= link_to "Dodaj Zgon", homiki_dodaj_path, class: "button" %>
+
+
+<style>
+  * {
+      color: white;
+      font-size: 20px;
+  }
+    body {
+        font-family: "Lucida Calligraphy";
+        background: #8700a8;
+        background: linear-gradient(90deg,rgba(135, 0, 168, 1) 0%, rgba(178, 60, 199, 1) 35%, rgba(187, 0, 255, 1) 100%);
+        padding: 10px;
+        text-align: center;
+    }
+    h1 { color: #e435ff;
+        font-size: 30px;
+    }
+    .button {
+        display: inline-block;
+        background: #e435ff;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        margin: 10px;
+        border-radius: 5px;
+    }
+    .button:hover { background: #ec78ff; }
+</style>
